@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/((?!assets/|images/|projects/|certificates/|favicon\\.svg|Aniket_Sawant_Resume\\.pdf).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
